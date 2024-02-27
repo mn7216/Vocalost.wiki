@@ -1,6 +1,6 @@
 Currently, a total of 12 functions are supported on Video Pages. These options will appear and function regardless if the video is still up or deleted.
 
-# -> Archives Tab: <-
+# Archives Tab:
 The main resources for finding info about a song.
 
 
