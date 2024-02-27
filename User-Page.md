@@ -2,7 +2,7 @@
 
 ## Nicolog
 Go to the Nicolog page of the user.
-Let's say we're on [AVTechNO!'s user page.# # ](https://www.nicovideo.jp/user/9979822)
+Let's say we're on [AVTechNO!'s user page.](https://www.nicovideo.jp/user/9979822)
 Using the Nicolog option will now bring us to AVTechNO!'s Nicolog. This allows us to view a log of videos the user (in this case AVTechNO!) has posted, their descriptions, view counts, publish date, and more.
 
 [Example](https://www.nicolog.jp/user/9979822)
