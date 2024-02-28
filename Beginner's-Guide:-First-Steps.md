@@ -12,6 +12,4 @@ Before anything, we need to figure out exactly _what_ we want to look for. As a 
 
 2. If you already have a producer in mind that's not in the discussion forum, feel free to start a thread for them! Getting more people interested will always increase the chance of stuff being found!
 
-After you've figured out what producer or song you want to help look for, there's a few very useful tools you can use to help you out:
-
-1. VocaDB: I'd say this is one of if not THE most useful resource you have. VocaDB has over **500,000** songs in its database, so the chances of you finding at least something that can help your search is high. 
+After you've figured out what producer or song you want to help look for, there's a few very useful tools you can use to help you out on the [resources page.](https://github.com/mn7216/Vocalost/wiki/Resources)
