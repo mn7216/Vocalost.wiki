@@ -41,11 +41,14 @@ Searches NicoNico by a song's id. Useful for finding vocaranks that weren't inde
 ### Openlists:
 Finds PUBLIC NND playlists that a song is in. Useful for finding playlists of a live broadcast, vocarank, or compilation video.
 
-### Youtube: Searches Youtube by a song's id. Some reprints have the original NND id in their description or title.
+### Youtube: 
+Searches Youtube by a song's id. Some reprints have the original NND id in their description or title.
 
-### Sogou: Searches Sogou by a song's id. Currently not very useful as it tends to return a lot of garbage results, so mainly here as a placeholder for an implementation that searches by song names rather than NND id which should make it more use.
+### Sogou: 
+Searches Sogou by a song's id. Currently not very useful as it tends to return a lot of garbage results, so mainly here as a placeholder for an implementation that searches by song names rather than NND id which should make it more use.
 
-### Yandex: Searches Yandex by a song's id. Similarly to Sogou, it's not that useful right now, although it SHOULD be more useful than Sogou. Will be expanded a lot in future updates.
+### Yandex: 
+Searches Yandex by a song's id. Similarly to Sogou, it's not that useful right now, although it SHOULD be more useful than Sogou. Will be expanded a lot in future updates.
 
 
 
