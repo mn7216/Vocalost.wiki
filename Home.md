@@ -5,3 +5,7 @@ This Userscript aims to make the process of identifying, searching for, and arch
 Currently, it has a total of 16 functions, 4 for [User Pages](https://github.com/mn7216/Vocalost/wiki/User-Page) and 12 for [Video Pages](https://github.com/mn7216/Vocalost/wiki/Video-Pages). You can view both by clicking on the links or on the sidebar.
 
 Note that the sources this script uses ARE NOT guaranteed to work. Many songs don't have Nicolog entries, for example.
+
+
+# Nicolog Translation Helper:
+Optional companion script to translate Nicolog for people who aren't as comfortable with Japanese and to not mess up formatting and mistranslate in the process like Google Translate does. Not super visually pleasing but should get the job done
