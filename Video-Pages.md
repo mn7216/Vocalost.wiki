@@ -20,11 +20,6 @@ Useful for getting the description and tags of songs without a Nicolog entry.
 ### Nicopedia
 Useful for getting the title, length, and date published for songs without a Nicolog entry.
 
-
-### Nicoran
-Largely identical to Nicopedia but also tells you if the song has been in an NND ranking before. (NOT vocarank)
-
-
 ### Archive.org
 Takes you to the Archive.org capture of a song's page if it exists. Useful for getting a song's thumbnail and details if a Nicolog entry doesn't exist.
 
@@ -46,7 +41,11 @@ Searches NicoNico by a song's id. Useful for finding vocaranks that weren't inde
 ### Openlists:
 Finds PUBLIC NND playlists that a song is in. Useful for finding playlists of a live broadcast, vocarank, or compilation video.
 
+### Youtube: Searches Youtube by a song's id. Some reprints have the original NND id in their description or title.
 
+### Sogou: Searches Sogou by a song's id. Currently not very useful as it tends to return a lot of garbage results, so mainly here as a placeholder for an implementation that searches by song names rather than NND id which should make it more use.
+
+### Yandex: Searches Yandex by a song's id. Similarly to Sogou, it's not that useful right now, although it SHOULD be more useful than Sogou. Will be expanded a lot in future updates.
 
 
 
