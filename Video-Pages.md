@@ -20,6 +20,9 @@ Useful for getting the description and tags of songs without a Nicolog entry.
 ### Nicopedia
 Useful for getting the title, length, and date published for songs without a Nicolog entry.
 
+### VocaDB
+VERYYYY useful for getting any info on a song. If the button takes you to a songs page, it may not be in the DB, but it's best to try and copy-paste the nicolog link into the "Add a song" submission box in VocaDB just to double-check.
+
 ### Archive.org
 Takes you to the Archive.org capture of a song's page if it exists. Useful for getting a song's thumbnail and details if a Nicolog entry doesn't exist.
 
@@ -50,5 +53,20 @@ Searches Sogou by a song's id. Currently not very useful as it tends to return a
 ### Yandex
 Searches Yandex by a song's id. Similarly to Sogou, it's not that useful right now, although it SHOULD be more useful than Sogou. Will be expanded a lot in future updates.
 
+# Database Tab
+
+Works by checking if the ID of the video you're on matches any of those in the database. If it does, then you'll see what vocarank it's in, its original title, and its availability. If no match is found, it'll say "No match found in database"
+
+### Title
+
+Shows the original title of the video
+
+### Availability
+
+Tells you whether or not the video is available on NND. Takes you to NND if you click on it (will be expanded to be more useful later)
+
+### Vocarank:
+
+Tells you what vocarank the video is in. Clicking on it will bring you to that vocarank.
 
 
