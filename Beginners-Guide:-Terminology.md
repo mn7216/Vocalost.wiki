@@ -1,7 +1,7 @@
 Are you confused by some of the terms being used in the community? Here's a quick guide to help you understand some of the most common ones:
 
 ## Vocalost:
-Is an abbreviation of and refers to "Vocaloid Lost Media". Generally, this term is extended to other vocal synths like UTAU as well. Remember, this also doesn't mean only lost music, it can refer to, for example, voicebanks or merchandise as well!
+Is an abbreviation of and refers to "Vocaloid Lost Media". Generally, this term is extended to other vocal synths like UTAU as well. This also doesn't mean only lost music, it can refer to, for example, voicebanks or merchandise as well!
 
 ## Reprint:
 A reprint is an upload of a song by someone other than the original producer. One of the main ways of finding lost songs is finding reprints of them. We also create our own reprints for archival purposes. 
