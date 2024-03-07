@@ -5,6 +5,8 @@ Interface is by far the most popular piece of Vocaloid lost media, so a lot of y
 2. It's EXTREMELY unlikely that you've found the original Interface if you think you might've. There are many fan recreations and PVs that attempt to recreate the original, and you most likely have come across one of these or someone trying to pass one off as the true original.
 3. Masa has been contacted numerous times about Interface and his lost songs. He has stated that he no longer has them and prefers not to discuss them further. Please respect his wishes and refrain from contacting him about these works.
 
+### Masa discussion is also banned in the discord, so please don't discuss him there.
+
 # First Steps:
 
 First, if you haven't already, join the vocalost discord, that's where all the searching takes place.
