@@ -13,7 +13,7 @@ Vocaranks (abbreviation of Vocaloid Rankings) were rankings of Vocaloid songs po
 Refers to the Vocaloid Database, a website that's essentially a giant wiki for over 500,000 vocaloid songs. [More on their resources page.](https://github.com/mn7216/Vocalost/wiki/Resources:-Vocadb)
 
 ## NND
-Stands for Nico Nico Douga, basically the Japanese equivalent of YouTube. This is where a lot of lost songs were originally posted.
+Stands for Nico Nico Douga, basically the Japanese equivalent of YouTube. This is where a lot of lost songs were originally posted. NND videos will have a code in their URL that starts with "sm" (most videos) or "nm" (for videos created with NicoNico Movie Maker). The sm/nm ID is very important since having it allows us to use the rest of the resources we have. Without the ID, we can't use most of our other resources.
 
 ## Nicolog
 Website that logs videos and users on NicoNico Douga. Useful for finding out a lot of info about a song.
