@@ -22,4 +22,4 @@ Before anything, we need to figure out exactly _what_ we want to look for. As a 
 
 2. If you have a producer in mind who's not in the discussion forum, feel free to start a thread for them! Generating more interest will always increase the chances of finding lost works!
 
-After you've figured out what producer or song you want to help look for, there's a few very useful tools you can use to help you out on the [resources page.](https://github.com/mn7216/Vocalost/wiki/Resources)
+After you've figured out what producer or song you want to help look for, [head here!](https://github.com/mn7216/Vocalost/wiki/Beginner's-Guide:-Starting-a-Search)
