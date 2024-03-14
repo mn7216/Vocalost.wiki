@@ -13,6 +13,7 @@ First, if you haven't already, join the vocalost discord, that's where all the s
 
 After you're in the server, finding a song might seem a bit daunting at first. This beginners guide aims to break down the process of searching for, identifying, and archiving songs.
 
+I would recommend [familiarizing yourself with the terminology](https://github.com/mn7216/Vocalost/wiki/Beginners-Guide:-Terminology)
 ### 1. Find a producer you're interested in.
 
 Before anything, we need to figure out exactly _what_ we want to look for. As a quick note, you might not see some of the super popular producers like DECO*27, wowaka, or Kikuo here because their songs are usually well-documented because of their popularity and we might not know if anything is lost from them.
