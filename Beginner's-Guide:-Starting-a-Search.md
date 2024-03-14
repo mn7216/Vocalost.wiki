@@ -45,3 +45,7 @@ graph TD
     L --> M[NND]
     M --> N[Openlists]
 ```
+
+
+After finding a song, refer to [this page.](https://github.com/mn7216/Vocalost/wiki/Beginner's-Guide:-What-to-do-after-finding-a-song%3F)
+If you weren't able to find a song using any of these methods, refer to this page (coming soon).
