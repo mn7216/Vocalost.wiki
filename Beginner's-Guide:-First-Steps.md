@@ -1,8 +1,8 @@
 # NOTE - Important info about Interface/Masa
-Interface is by far the most popular piece of Vocaloid lost media, so a lot of you might be getting involved with the community because of it. However, because of its popularity, there's also a LOT of misinformation and important things you should know about it (and other Masa works like Medical Wedding)
+Interface is by far the most popular piece of Vocaloid lost media, so a lot of you might be getting involved with the community because of it. However, because of its popularity, there's also a LOT of misinformation and important things you should know about Interface and other Masa works like Medical Wedding. 
 
 1. Interface is relatively well-known even in the wider lost media community, so many people have already searched for it extensively without success.
-2. It's EXTREMELY unlikely that you've found the original Interface if you think you might've. There are many fan recreations and PVs that attempt to recreate the original, and you most likely have come across one of these or someone trying to pass one off as the true original.
+2. It's EXTREMELY unlikely that you've found the original Interface if you think you might've. There are many fan recreations and PVs that attempt to recreate the original, and you most likely have come across one of these or someone trying to pass one off as the real song.
 3. Masa has been contacted numerous times about Interface and his lost songs. He has stated that he no longer has them and prefers not to discuss them further. Please respect his wishes and refrain from contacting him about these works.
 
 ### Masa discussion is also banned in the discord, so please don't discuss him there.
