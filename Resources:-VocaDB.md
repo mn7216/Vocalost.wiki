@@ -1,4 +1,4 @@
-# [Vocadb](https://vocadb.net/)
+# [VocaDB](https://vocadb.net/)
 
 From their website: "VocaDB is a free to use database for discography information about Vocaloid and related voice synthesizers such as UTAU."
 
