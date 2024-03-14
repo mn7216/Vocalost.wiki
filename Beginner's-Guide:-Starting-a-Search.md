@@ -1,7 +1,7 @@
 Okay, after you've found a producer whose songs you want to search for, there's a general hierarchy of steps you can take:
 
 ## 1. Identify the songs
-It's difficult to find the songs when you don't know what you're looking for. The most important things to find are usually the song's [NND](https://github.com/mn7216/Vocalost/wiki/Beginners-Guide:-Terminology#vocarank)sm/nm ID, the song's title, and a [vocarank clip](https://github.com/mn7216/Vocalost/wiki/Beginners-Guide:-Terminology#vocarank) of the song. The vocarank clip does provide both the title and ID of the song, but they're difficult to find without having leads beforehand.
+It's difficult to find the songs when you don't know what you're looking for. The most important things to find are usually the song's [NND](https://github.com/mn7216/Vocalost/wiki/Beginners-Guide:-Terminology#vocarank) sm/nm ID, the song's title, and a [vocarank clip](https://github.com/mn7216/Vocalost/wiki/Beginners-Guide:-Terminology#vocarank) of the song. The vocarank clip does provide both the title and ID of the song, but they're difficult to find without having leads beforehand.
 
 The ID is by far the most important out of all the leads you can find. Having it allows you to use more resources (for example [nicolog](https://github.com/mn7216/Vocalost/wiki/Beginners-Guide:-Terminology#vocarank))
 
